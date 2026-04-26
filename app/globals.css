@@ -1,0 +1,44 @@
+/* Import Tailwind base styles, components, and utilities */
+@import "tailwindcss";
+
+/* 
+  Example of how to use a Tailwind plugin.
+  This line is commented out; to enable it, uncomment and make sure the plugin is installed.
+*/
+/* @plugin tailwindcss-animate; */
+
+/* 
+  Example of how to use a Tailwind theme .
+  This line defines custom CSS variables for breakpoints and colors.
+*/
+@theme {
+  /* Breakpoint variables for responsive design */
+  --breakpoint-*: initial;
+  --breakpoint-xsm: 360px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1440px;
+
+  /* Custom color variables */
+  --color-primary: #1da1f2;
+  --color-orange-500: #ffa500;
+}
+
+/* =========================
+   Number Input Styling
+   ========================= */
+
+/* Hide default spinners in Chrome, Safari, and Edge */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Hide default spinners in Firefox */
+input[type="number"] {
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
